@@ -98,7 +98,7 @@ deployments or as guarantees of business results.
 
 1. You describe the current situation and the outcome you want.
 2. I turn it into a practical scope, priorities and acceptance criteria.
-3. We can begin with the complete project or one focused paid stage.
+3. I take responsibility for the full delivery: scope, implementation, verification and handover. When phased delivery is the right architecture, each stage is defined around a complete business outcome.
 4. You receive a reviewable result, source and the agreed handover materials.
 
 **[Describe your project](https://work.matiushkin.com/en/contact)** ·
