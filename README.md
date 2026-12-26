@@ -23,22 +23,32 @@ Custom websites and redesigns for service companies, hospitality businesses
 and specialists — with a distinctive visual direction, responsive experience,
 multilingual content, enquiry paths and a sound technical SEO foundation.
 
-[See website development](https://work.matiushkin.com/en/services/websites)
+[See website development](https://work.matiushkin.com/en/services/websites) ·
+[Tworzenie stron internetowych](https://work.matiushkin.com/services/websites)
 
 ### Less repetitive manual work
 
-Focused automation for reporting, Excel/CSV reconciliation, document flows and
-operational tasks. The goal is not “more software”; it is fewer avoidable steps,
-clear exceptions and a result your team can verify.
+I automate recurring reports, Excel/CSV reconciliation and document flows.
+Your team can review flagged exceptions and trace the result back to its source.
 
-[See business automation](https://work.matiushkin.com/en/services/business-automation)
+[See business automation](https://work.matiushkin.com/en/services/business-automation) ·
+[Automatyzacja procesów biznesowych](https://work.matiushkin.com/services/business-automation)
 
 ### Better-organized operations and connected tools
 
 Web applications, internal tools, CRM workflows and API integrations designed
 around the real process instead of forcing the process into a generic product.
 
-[See custom software](https://work.matiushkin.com/en/services/custom-software)
+[See custom software](https://work.matiushkin.com/en/services/custom-software) ·
+[Dedykowane oprogramowanie](https://work.matiushkin.com/services/custom-software)
+
+### Technical SEO for existing websites
+
+I use a site crawl and Google Search Console data to diagnose indexing issues.
+I implement agreed fixes and track changes over an agreed observation period.
+
+[See technical SEO](https://work.matiushkin.com/en/services/seo-growth) ·
+[Audyt techniczny SEO i indeksacja](https://work.matiushkin.com/services/seo-growth)
 
 ## Selected work
 
@@ -67,12 +77,12 @@ indexing.
 
 [View the case](https://work.matiushkin.com/en/projects/tetiana-matiushkina)
 
-### Beauty Platform — anonymized product in preparation for launch
+### Atelier Operations Platform — anonymized client project
 
-An interactive product catalogue and virtual try-on concept with management and
-CRM components. The presentation uses synthetic materials and keeps the owner,
-brand and original address private; functions still in preparation are labelled
-as such.
+I built an atelier system that connects a responsive catalogue to a protected
+CRM. It carries the selected variant into the enquiry and links consultations,
+orders, returns and stock. The public preview uses a synthetic interface and
+assets. Business launch is pending the owner's data and approval.
 
 [View the anonymized case](https://work.matiushkin.com/en/projects/beauty-platform)
 
