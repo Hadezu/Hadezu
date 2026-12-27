@@ -86,6 +86,18 @@ assets. Business launch is pending the owner's data and approval.
 
 [View the anonymized case](https://work.matiushkin.com/en/projects/beauty-platform)
 
+### Economic Network — a commercial CRM with two independent AI agents
+
+I built an internal workspace linking company history, opportunities, proposals,
+GPT/Gemini tasks, owner approvals and costs. Telegram and ChatGPT connect through
+the existing control workflow. The public demonstration is isolated, uses fictional
+data and sends no messages or model requests; it is not evidence of profitability.
+
+[Explore the project](https://work.matiushkin.com/en/proof/economic-network) ·
+[Wersja polska](https://work.matiushkin.com/proof/economic-network) ·
+[Try the interactive demo](https://work.matiushkin.com/demos/economic-network/?lang=en) ·
+[Watch the 30-second interface demonstration](https://work.matiushkin.com/demos/economic-network/economic-network-demo.webm)
+
 ## Engineering evidence you can inspect
 
 - [Operations Desk](https://github.com/Hadezu/operations-desk-reliability) —
