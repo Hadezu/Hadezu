@@ -98,6 +98,22 @@ data and sends no messages or model requests; it is not evidence of profitabilit
 [Try the interactive demo](https://work.matiushkin.com/demos/economic-network/?lang=en) ·
 [Watch the 30-second interface demonstration](https://work.matiushkin.com/demos/economic-network/economic-network-demo.webm)
 
+## Working demos
+
+- **Training Flow.** Run a short SCORM course, resume progress, review quiz answers and download this browser’s attempt history as CSV.
+  [Demo](https://work.matiushkin.com/en/training) · [Case in English](https://work.matiushkin.com/en/projects/training-flow) ·
+  [Opis po polsku](https://work.matiushkin.com/projects/training-flow) · [Source](https://github.com/Hadezu/training-workflow-demo).
+- **Field Kit.** Record checks, resolve an issue and produce a handover offline. Export and restore a backup of saved jobs between browsers.
+  [Demo](https://work.matiushkin.com/samples/field-kit/?lang=en) · [Case in English](https://work.matiushkin.com/en/projects/field-service-pwa) ·
+  [Opis po polsku](https://work.matiushkin.com/projects/field-service-pwa) · [Source](https://github.com/Hadezu/field-service-pwa-demo).
+- **Content Desk.** Edit bilingual pages, restore a local draft and compare revisions before role-based approval and publishing.
+  [Demo](https://work.matiushkin.com/en/content-desk) · [Case in English](https://work.matiushkin.com/en/projects/content-desk) ·
+  [Opis po polsku](https://work.matiushkin.com/projects/content-desk) · [Source](https://github.com/Hadezu/content-desk-demo).
+
+These independent demos use synthetic data. Training attempts are scoped to one
+browser, Field Kit saves jobs on the device, and Content Desk uses temporary
+demo workspaces. Each source link opens a separate runnable project.
+
 ## Engineering evidence you can inspect
 
 - [Operations Desk](https://github.com/Hadezu/operations-desk-reliability) —
